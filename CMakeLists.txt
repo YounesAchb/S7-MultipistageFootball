@@ -91,3 +91,15 @@ add_executable(tracking_homographie_equipes
 )
 
 target_link_libraries(tracking_homographie_equipes PRIVATE ${OpenCV_LIBS})
+
+
+
+
+add_executable(tracking_homographie_tableau_bord
+    src/vue_haut/tracking_homographie_tableau_bord.cpp
+)
+
+target_link_libraries(tracking_homographie_tableau_bord PRIVATE
+    ${OpenCV_LIBS}
+)
+
